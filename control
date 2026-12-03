@@ -1,0 +1,9 @@
+Package: com.user.moderncallui16
+Name: ModernCallUI16
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Modern iOS 27 style call interface for iOS 16
+Maintainer: User
+Author: User
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
